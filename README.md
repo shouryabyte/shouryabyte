@@ -1,9 +1,9 @@
+
 # Hi, I'm Shourya 👋
 
 Software Developer | Backend Engineering | Distributed Systems
 
-I enjoy building scalable software, designing reliable backend systems,
-and solving real-world engineering problems.
+I enjoy building scalable software, designing reliable backend systems, and solving real-world engineering problems.
 
 - Currently exploring Distributed Systems, System Design, and AI Integration.
 - Interested in Software Engineering, Backend Development, and AI-driven applications.
@@ -15,7 +15,7 @@ and solving real-world engineering problems.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
@@ -25,7 +25,6 @@ and solving real-world engineering problems.
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
 
 **Databases & Infrastructure**
 
@@ -43,7 +42,6 @@ and solving real-world engineering problems.
 | Vaultline | Distributed file backup system with chunking, replication, deduplication, and fault tolerance. |
 | Job Search MCP Server | MCP server with multi-source job aggregation, caching, and intelligent ranking. |
 | Rate Limiter | Token bucket and sliding window rate-limiting implementations. |
-| Chatify | Real-time messaging application using WebSockets and secure authentication. |
 
 ## GitHub Activity
 
